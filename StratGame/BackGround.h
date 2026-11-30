@@ -1,13 +1,16 @@
 #pragma once
 #include<iostream>
 #include<SFML/Graphics.hpp>
-
+#include<vector>
+#include"Grassblock.h"
 
 class BackGround {
 public:
 	BackGround();
 	void draw(sf::RenderWindow& r);
+	void drawGrass(sf::RenderWindow& r);
 private:
 	sf::RectangleShape background;
-	
+	std::vector<Grassblock> grass;
+	int numberOfBlocks = 7 * 5;
 };

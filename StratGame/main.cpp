@@ -24,6 +24,7 @@ int main() {
 		}
 		window.clear(sf::Color::Black);
 		background.draw(window);
+		background.drawGrass(window);
 		window.display();
 	}
 }

@@ -219,7 +219,8 @@
             "c:\\users\\lucas\\downloads\\sfml\\sfml-2.6.1\\include\\sfml\\graphics\\vertexbuffer.hpp",
             "c:\\users\\lucas\\source\\repos\\stratgame\\stratgame\\background.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\iostream",
-            "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\istream"
+            "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\istream",
+            "c:\\users\\lucas\\source\\repos\\stratgame\\stratgame\\grassblock.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []
