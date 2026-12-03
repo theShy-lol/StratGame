@@ -5,7 +5,7 @@ class Grassblock {
 public:
 	Grassblock();
 	void draw(sf::RenderWindow& r);
-	sf::RectangleShape getBlock();
+	sf::RectangleShape& getBlock();
 private:
 	sf::RectangleShape block;
 };

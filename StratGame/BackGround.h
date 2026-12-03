@@ -12,5 +12,5 @@ public:
 private:
 	sf::RectangleShape background;
 	std::vector<Grassblock> grass;
-	int numberOfBlocks = 7 * 5;
+	int numberOfBlocks = 10 * 5;
 };

@@ -14,12 +14,13 @@ BackGround::BackGround() {
 	this->grass.reserve(this->numberOfBlocks);
 	for (int i = 0; i < this->numberOfBlocks; ++i) {
 		this->grass.emplace_back();
-		this->grass[i].getBlock().setSize(sf::Vector2f(1400 / 5, 1400 / 5));
+		this->grass[i].getBlock().setSize(sf::Vector2f(1400 / 10, 700 / 5));
 		this->grass[i].getBlock().setPosition(x, y);
-		if (this->grass[i].getBlock().getPosition().x >= treshHold) {
-			y += 1400 / 5;
+		if (this->grass[i].getBlock().getPosition().x >= 1500) {
+			x = this->background.getPosition().x - this->grass[i].getBlock().getSize().x;
+			y += 700 / 5;
 		}
-		x += 1400 / 5;
+		x += 1400 / 10;
 	}
 }
 
