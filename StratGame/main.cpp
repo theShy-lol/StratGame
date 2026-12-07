@@ -1,7 +1,10 @@
 #include<iostream>
 #include<SFML/Graphics.hpp>
 #include"Constants.h"
+#include"Plantspace.h"
 #include"BackGround.h"
+#include"Animals.h"
+#include"AnimalContainer.h"
 
 int main() {
 	//Window
@@ -11,20 +14,30 @@ int main() {
 
 	//Clock
 	sf::Clock clock;
+	float dt;
 
 	//Background
 	BackGround background;
+	Plantspace plantspace;
+	AnimalContainer animal;
+	Animals racoon;
 
 	//Main loop
 	while (window.isOpen()) {
 		sf::Event event;
+		dt = clock.restart().asSeconds();
 		while (window.pollEvent(event)) {
 			if (event.type == sf::Event::Closed)
 				window.close();
 		}
+		animal.take(window);
+		animal.put(background.getBackground(), window);
+		animal.update(dt, window);
 		window.clear(sf::Color::Black);
 		background.draw(window);
 		background.drawGrass(window);
+		plantspace.draw(window);
+		animal.draw(window);
 		window.display();
 	}
 }

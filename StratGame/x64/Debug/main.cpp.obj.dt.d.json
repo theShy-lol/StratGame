@@ -220,8 +220,11 @@
             "c:\\users\\lucas\\downloads\\sfml\\sfml-2.6.1\\include\\sfml\\graphics\\text.hpp",
             "c:\\users\\lucas\\downloads\\sfml\\sfml-2.6.1\\include\\sfml\\graphics\\vertexbuffer.hpp",
             "c:\\users\\lucas\\source\\repos\\stratgame\\stratgame\\constants.h",
+            "c:\\users\\lucas\\source\\repos\\stratgame\\stratgame\\plantspace.h",
             "c:\\users\\lucas\\source\\repos\\stratgame\\stratgame\\background.h",
-            "c:\\users\\lucas\\source\\repos\\stratgame\\stratgame\\grassblock.h"
+            "c:\\users\\lucas\\source\\repos\\stratgame\\stratgame\\grassblock.h",
+            "c:\\users\\lucas\\source\\repos\\stratgame\\stratgame\\animals.h",
+            "c:\\users\\lucas\\source\\repos\\stratgame\\stratgame\\animalcontainer.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []

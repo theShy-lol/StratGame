@@ -1,0 +1,19 @@
+#pragma once
+#include<SFML/Graphics.hpp>
+#include<vector>
+#include"Animals.h"
+
+class AnimalContainer {
+public:
+	AnimalContainer();
+	void draw(sf::RenderWindow& r);
+	void take(sf::RenderWindow& r);
+	void put(std::vector<Grassblock>& grasse, sf::RenderWindow& r);
+	void attack();
+	void update(float dt, sf::RenderWindow& r);
+private:
+	std::vector<Animals> animals;
+	std::vector<Animals> displayed;
+	int maxNr = 40;
+	bool isTaken = false;
+};

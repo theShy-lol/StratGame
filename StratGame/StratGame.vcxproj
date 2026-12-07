@@ -142,14 +142,20 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="AnimalContainer.cpp" />
     <ClCompile Include="BackGround.cpp" />
     <ClCompile Include="Grassblock.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="Animals.cpp" />
+    <ClCompile Include="Plantspace.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="AnimalContainer.h" />
     <ClInclude Include="BackGround.h" />
     <ClInclude Include="Constants.h" />
     <ClInclude Include="Grassblock.h" />
+    <ClInclude Include="Animals.h" />
+    <ClInclude Include="Plantspace.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

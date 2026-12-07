@@ -9,6 +9,7 @@ public:
 	BackGround();
 	void draw(sf::RenderWindow& r);
 	void drawGrass(sf::RenderWindow& r);
+	std::vector<Grassblock>& getBackground() { return this->grass; };
 private:
 	sf::RectangleShape background;
 	std::vector<Grassblock> grass;
