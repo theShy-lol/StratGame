@@ -2,6 +2,7 @@
 #include<SFML/Graphics.hpp>
 #include<vector>
 #include"Animals.h"
+#include<optional>
 
 class AnimalContainer {
 public:
@@ -14,6 +15,6 @@ public:
 private:
 	std::vector<Animals> animals;
 	std::vector<Animals> displayed;
+	std::optional<Animals> selected;
 	int maxNr = 40;
-	bool isTaken = false;
 };
