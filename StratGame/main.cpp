@@ -5,6 +5,7 @@
 #include"BackGround.h"
 #include"Animals.h"
 #include"AnimalContainer.h"
+#include"Enemy.h"
 
 int main() {
 	//Window
@@ -19,8 +20,11 @@ int main() {
 	//Background
 	BackGround background;
 	Plantspace plantspace;
+
+	//Entities
 	AnimalContainer animal;
 	Animals racoon;
+	Enemy enemy;
 
 	//Main loop
 	while (window.isOpen()) {
@@ -37,6 +41,7 @@ int main() {
 		background.draw(window);
 		background.drawGrass(window);
 		plantspace.draw(window);
+		enemy.draw(window);
 		animal.draw(window);
 		window.display();
 	}
