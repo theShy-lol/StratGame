@@ -17,4 +17,5 @@ private:
 	std::vector<Animals> displayed;
 	std::optional<Animals> selected;
 	int maxNr = 40;
+	float speed = 15.f;
 };

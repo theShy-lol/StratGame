@@ -7,6 +7,8 @@
 #include"AnimalContainer.h"
 #include"Enemy.h"
 
+
+
 int main() {
 	//Window
 	sf::RenderWindow window(sf::VideoMode({ SCREEN_WIDTH,SCREEN_HEIGHT }), "STRAT");
@@ -15,7 +17,7 @@ int main() {
 
 	//Clock
 	sf::Clock clock;
-	float dt;
+	float dt = 0.0f;
 
 	//Background
 	BackGround background;
@@ -25,6 +27,8 @@ int main() {
 	AnimalContainer animal;
 	Animals racoon;
 	Enemy enemy;
+	//Animations
+
 
 	//Main loop
 	while (window.isOpen()) {

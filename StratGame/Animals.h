@@ -3,16 +3,21 @@
 #include<SFML/Graphics.hpp>
 #include<vector>
 #include"Grassblock.h"
+#include"Weapon.h"
 
 class Animals {
 public:
 	Animals();
 	void draw(sf::RenderWindow& r);
 	sf::Sprite& getAnimal() { return this->sprite; };
+	sf::Sprite& getWeapon() { return weapon.getFront(); };
 private:
+	Weapon weapon;
 	sf::Sprite sprite;
 	sf::Texture texture;
 	sf::Sprite takenSprite;
 	int cost = 50;
 	int life = 5;
+	int damage = 10;
+
 };

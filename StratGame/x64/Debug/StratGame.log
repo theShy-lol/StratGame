@@ -1,7 +1,2 @@
-﻿  Enemy.cpp
-C:\Users\Lucas\source\repos\StratGame\StratGame\Enemy.cpp(11,43): warning C4305: 'argument': truncation from 'double' to 'T'
-C:\Users\Lucas\source\repos\StratGame\StratGame\Enemy.cpp(11,43): warning C4305:         with
-C:\Users\Lucas\source\repos\StratGame\StratGame\Enemy.cpp(11,43): warning C4305:         [
-C:\Users\Lucas\source\repos\StratGame\StratGame\Enemy.cpp(11,43): warning C4305:             T=float
-C:\Users\Lucas\source\repos\StratGame\StratGame\Enemy.cpp(11,43): warning C4305:         ]
+﻿  AnimalContainer.cpp
   StratGame.vcxproj -> C:\Users\Lucas\source\repos\StratGame\x64\Debug\StratGame.exe
