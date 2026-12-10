@@ -4,12 +4,11 @@
 #include"Animals.h"
 #include"Grassblock.h"
 
-Animals::Animals() : weapon(this->damage) {
+Animals::Animals() : weapon(this->damage, this->range) {
 	if (!this->texture.loadFromFile("Sprites/racoon.png")) {
 		std::cout << "Problem loading the racoon sprite";
 	}
 	this->sprite.setTexture(this->texture);
-	this->weapon.setPosition(this->sprite.getPosition().x, this->sprite.getPosition().y);
 }
 
 void Animals::draw(sf::RenderWindow& r) {
@@ -17,6 +16,15 @@ void Animals::draw(sf::RenderWindow& r) {
 	this->weapon.draw(r);
 }
 
+void Animals::attack(float dt) {
+	weapon.getFront().rotate(45 * dt);
+	weapon.getFront().move(velocityX * dt, 0.0f);
+}
+
+void Animals::recoil() {
+	if (weapon.getFront().getPosition().x  + this->sprite.getPosition().x > range)
+		this->velocityX = -velocityX;
+}
 
 
 

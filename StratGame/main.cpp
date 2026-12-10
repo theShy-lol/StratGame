@@ -17,7 +17,7 @@ int main() {
 
 	//Clock
 	sf::Clock clock;
-	float dt = 0.0f;
+	float dt = 0;
 
 	//Background
 	BackGround background;
@@ -27,6 +27,7 @@ int main() {
 	AnimalContainer animal;
 	Animals racoon;
 	Enemy enemy;
+	Weapon weapon(10,720);
 	//Animations
 
 
@@ -40,6 +41,7 @@ int main() {
 		}
 		animal.take(window);
 		animal.put(background.getBackground(), window);
+		animal.attack(dt);
 		animal.update(dt, window);
 		window.clear(sf::Color::Black);
 		background.draw(window);

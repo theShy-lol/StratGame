@@ -8,7 +8,11 @@
 class Animals {
 public:
 	Animals();
+
 	void draw(sf::RenderWindow& r);
+	void attack(float dt);
+	void recoil();
+
 	sf::Sprite& getAnimal() { return this->sprite; };
 	sf::Sprite& getWeapon() { return weapon.getFront(); };
 private:
@@ -19,5 +23,6 @@ private:
 	int cost = 50;
 	int life = 5;
 	int damage = 10;
-
+	int range = 140 * 5;
+	int velocityX = 300;
 };

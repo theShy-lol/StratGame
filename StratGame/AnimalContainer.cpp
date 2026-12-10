@@ -15,6 +15,7 @@ AnimalContainer::AnimalContainer() {
 void AnimalContainer::draw(sf::RenderWindow& r) {
 	for (auto& i : this->animals) {
 		r.draw(i.getAnimal());
+		r.draw(i.getWeapon());
 	}
 	for (auto& j : this->displayed) {
 		r.draw(j.getAnimal());
@@ -22,7 +23,6 @@ void AnimalContainer::draw(sf::RenderWindow& r) {
 
 	if (this->selected.has_value()) {
 		r.draw(this->selected->getAnimal());
-		r.draw(this->selected->getWeapon());
 	}
 }
 
@@ -51,11 +51,9 @@ void AnimalContainer::update(float dt, sf::RenderWindow& r) {
 		bounds.top + bounds.height / 2.f
 	);
 	this->selected->getAnimal().setPosition(worldPos);
-	this->selected->getWeapon().setPosition(this->selected->getAnimal().getPosition().x,
-		this->selected->getAnimal().getPosition().y);
-	this->selected->getWeapon().rotate(45 * dt);
-	this->selected->getWeapon().move(speed * dt, 0.0f);
-	}
+	this->selected->getWeapon().setPosition(sf::Vector2f(this->selected->getAnimal().getPosition().x + 30,
+		this->selected->getAnimal().getPosition().y));
+}
 
 void AnimalContainer::put(std::vector<Grassblock>& grasse, sf::RenderWindow& r) {
 	if (!this->selected.has_value())
@@ -71,7 +69,18 @@ void AnimalContainer::put(std::vector<Grassblock>& grasse, sf::RenderWindow& r) 
 			grass.isOcuped(true);
 			this->animals.push_back(*this->selected);
 			this->selected.reset();
+			isPut = true;
 			break;
 		}
 	}
 }
+
+void AnimalContainer::attack (float dt)  {
+	if (isPut) {
+		for (auto& i : this->animals) {
+			i.attack(dt);
+			i.recoil();
+		}
+	}
+}
+
