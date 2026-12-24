@@ -27,7 +27,7 @@ int main() {
 	AnimalContainer animal;
 	Animals racoon;
 	Enemy enemy;
-	Weapon weapon(10,720);
+	Weapon weapon;
 	//Animations
 
 

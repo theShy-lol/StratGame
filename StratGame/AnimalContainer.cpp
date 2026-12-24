@@ -79,7 +79,6 @@ void AnimalContainer::attack (float dt)  {
 	if (isPut) {
 		for (auto& i : this->animals) {
 			i.attack(dt);
-			i.recoil();
 		}
 	}
 }
