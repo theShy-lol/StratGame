@@ -29,6 +29,16 @@ void Animals::attack(float dt) {
 	}
 }
 
+void Animals::reset_weapon(int animalPositionX,int animalPositionY, sf::Sprite& animal) {
+	const int treshHold = 1700;
+	sf::FloatRect bounds = animal.getGlobalBounds();
+	for (auto& i : weapons) {
+		sf::FloatRect weaponBounds = i.getFront().getGlobalBounds();
+		if(weaponBounds.left >= treshHold)
+			i.getFront().setPosition(animalPositionX, animalPositionY);
+	}
+}
+
 
 
 

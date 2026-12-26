@@ -11,7 +11,7 @@ public:
 
 	void draw(sf::RenderWindow& r);
 	void attack(float dt);
-	void recoil();
+	void reset_weapon(int animalPositionX, int animalPositionY, sf::Sprite& animal);
 
 	sf::Sprite& getAnimal() { return this->sprite; };
 	sf::Sprite& getWeapon() { for(auto& i : weapons) return i.getFront(); };

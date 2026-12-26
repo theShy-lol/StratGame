@@ -5,7 +5,7 @@
 #include"BackGround.h"
 #include"Animals.h"
 #include"AnimalContainer.h"
-#include"Enemy.h"
+#include"EnemyContainer.h"
 
 
 
@@ -26,7 +26,7 @@ int main() {
 	//Entities
 	AnimalContainer animal;
 	Animals racoon;
-	Enemy enemy;
+	EnemyContainer enemy;
 	Weapon weapon;
 	//Animations
 
@@ -42,6 +42,7 @@ int main() {
 		animal.take(window);
 		animal.put(background.getBackground(), window);
 		animal.attack(dt);
+		enemy.move(dt);
 		animal.update(dt, window);
 		window.clear(sf::Color::Black);
 		background.draw(window);

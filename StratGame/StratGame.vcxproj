@@ -145,6 +145,7 @@
     <ClCompile Include="AnimalContainer.cpp" />
     <ClCompile Include="BackGround.cpp" />
     <ClCompile Include="Enemy.cpp" />
+    <ClCompile Include="EnemyContainer.cpp" />
     <ClCompile Include="Grassblock.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Animals.cpp" />
@@ -156,6 +157,7 @@
     <ClInclude Include="BackGround.h" />
     <ClInclude Include="Constants.h" />
     <ClInclude Include="Enemy.h" />
+    <ClInclude Include="EnemyContainer.h" />
     <ClInclude Include="Grassblock.h" />
     <ClInclude Include="Animals.h" />
     <ClInclude Include="Plantspace.h" />

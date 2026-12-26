@@ -79,6 +79,8 @@ void AnimalContainer::attack (float dt)  {
 	if (isPut) {
 		for (auto& i : this->animals) {
 			i.attack(dt);
+			i.reset_weapon(i.getAnimal().getPosition().x, i.getAnimal().getPosition().y, 
+				i.getAnimal());
 		}
 	}
 }
