@@ -1,2 +1,20 @@
-﻿  EnemyContainer.cpp
+﻿  AnimalContainer.cpp
+C:\Users\Lucas\source\repos\StratGame\StratGame\AnimalContainer.cpp(87,77): warning C4244: 'argument': conversion from 'const T' to 'int', possible loss of data
+C:\Users\Lucas\source\repos\StratGame\StratGame\AnimalContainer.cpp(87,77): warning C4244:         with
+C:\Users\Lucas\source\repos\StratGame\StratGame\AnimalContainer.cpp(87,77): warning C4244:         [
+C:\Users\Lucas\source\repos\StratGame\StratGame\AnimalContainer.cpp(87,77): warning C4244:             T=float
+C:\Users\Lucas\source\repos\StratGame\StratGame\AnimalContainer.cpp(87,77): warning C4244:         ]
+C:\Users\Lucas\source\repos\StratGame\StratGame\AnimalContainer.cpp(87,46): warning C4244: 'argument': conversion from 'const T' to 'int', possible loss of data
+C:\Users\Lucas\source\repos\StratGame\StratGame\AnimalContainer.cpp(87,46): warning C4244:         with
+C:\Users\Lucas\source\repos\StratGame\StratGame\AnimalContainer.cpp(87,46): warning C4244:         [
+C:\Users\Lucas\source\repos\StratGame\StratGame\AnimalContainer.cpp(87,46): warning C4244:             T=float
+C:\Users\Lucas\source\repos\StratGame\StratGame\AnimalContainer.cpp(87,46): warning C4244:         ]
+  Animals.cpp
+C:\Users\Lucas\source\repos\StratGame\StratGame\Animals.cpp(36,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Lucas\source\repos\StratGame\StratGame\Animals.cpp(36,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  Enemy.cpp
+  EnemyContainer.cpp
+  Weapon.cpp
+  main.cpp
+  Generating Code...
   StratGame.vcxproj -> C:\Users\Lucas\source\repos\StratGame\x64\Debug\StratGame.exe

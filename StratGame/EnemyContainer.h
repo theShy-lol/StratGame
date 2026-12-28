@@ -1,5 +1,6 @@
 #pragma once
 #include"Enemy.h"
+#include"Weapon.h"
 #include"Grassblock.h"
 #include<SFML/Graphics.hpp>
 
@@ -10,6 +11,7 @@ public:
 
 	void draw(sf::RenderWindow& r);
 	void move(float dt);
+	void takeDamage(Weapon& weapon, int damage);
 private:
 	std::vector<Enemy> enemies;
 	int capacity = 30;

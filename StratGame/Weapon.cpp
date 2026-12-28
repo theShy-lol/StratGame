@@ -22,3 +22,7 @@ void Weapon::setPosition(float x, float y) {
 void Weapon::setOrigin(float x, float y) {
 	this->front.setOrigin(x, y);
 }
+
+void Weapon::resetHits() {
+	this->hitEnemies.clear();
+}

@@ -42,6 +42,10 @@ int main() {
 		animal.take(window);
 		animal.put(background.getBackground(), window);
 		animal.attack(dt);
+		for (auto& a : animal.getAnimals()) {
+			for(auto& w: a.getWeapon())
+				enemy.takeDamage(w, w.getDamage());
+		}
 		enemy.move(dt);
 		animal.update(dt, window);
 		window.clear(sf::Color::Black);

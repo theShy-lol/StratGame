@@ -11,11 +11,15 @@ public:
 	void takeDamage(int damage);
 
 	//Geters
-	sf::Sprite& getEnemy() { return this->sprite; };
+	sf::Sprite& getEnemy() { return this->sprite; }
+	int getHealth() const{ return this->health; }
+	int getID() const { return this->id; }
 
 private:
 	sf::Sprite sprite;
 	sf::Texture texture;
 
-	int health = 10;
+	int health = 40;
+	int id;
+	inline static int nextId = 0;
 };

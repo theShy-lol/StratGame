@@ -11,9 +11,7 @@ Animals::Animals()  {
 	sf::FloatRect bounds = this->sprite.getGlobalBounds();
 	this->sprite.setTexture(this->texture);
 	this->weapons.reserve(4);
-	for (int i = 0; i < 4; ++i) {
-		this->weapons.emplace_back();
-	}
+	this->weapons.emplace_back();
 }
 
 void Animals::draw(sf::RenderWindow& r) {
@@ -34,8 +32,10 @@ void Animals::reset_weapon(int animalPositionX,int animalPositionY, sf::Sprite& 
 	sf::FloatRect bounds = animal.getGlobalBounds();
 	for (auto& i : weapons) {
 		sf::FloatRect weaponBounds = i.getFront().getGlobalBounds();
-		if(weaponBounds.left >= treshHold)
+		if (weaponBounds.left >= treshHold) {
 			i.getFront().setPosition(animalPositionX, animalPositionY);
+			i.resetHits();
+		}
 	}
 }
 

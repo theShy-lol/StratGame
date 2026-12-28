@@ -4,6 +4,7 @@
 #include<iostream>
 
 Enemy::Enemy() {
+	this->id = this->nextId++;
 	const int distance = 400;
 	if (!this->texture.loadFromFile("Sprites/robot.png"))
 		std::cout << "Error loading robot texture\n";
@@ -16,7 +17,7 @@ void Enemy::draw(sf::RenderWindow& r) {
 }
 
 void Enemy::die() {
-	if (this->health = 0) {
+	if (this->health <= 0) {
 		this->sprite.scale(0.0f, 0.0f);
 	}
 }
@@ -24,3 +25,4 @@ void Enemy::die() {
 void Enemy::takeDamage(int damage) {
 	this->health -= damage;
 }
+

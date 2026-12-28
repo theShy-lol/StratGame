@@ -15,7 +15,9 @@ AnimalContainer::AnimalContainer() {
 void AnimalContainer::draw(sf::RenderWindow& r) {
 	for (auto& i : this->animals) {
 		r.draw(i.getAnimal());
-		r.draw(i.getWeapon());
+		for (auto& a : i.getWeapon()) {
+			r.draw(a.getFront());
+		}
 	}
 	for (auto& j : this->displayed) {
 		r.draw(j.getAnimal());
@@ -51,8 +53,11 @@ void AnimalContainer::update(float dt, sf::RenderWindow& r) {
 		bounds.top + bounds.height / 2.f
 	);
 	this->selected->getAnimal().setPosition(worldPos);
-	this->selected->getWeapon().setPosition(sf::Vector2f(this->selected->getAnimal().getPosition().x + 30,
-		this->selected->getAnimal().getPosition().y));
+	for (auto& w : this->selected->getWeapon()) {
+		w.getFront().setPosition(sf::Vector2f(this->selected->getAnimal().getPosition().x + 30,
+			this->selected->getAnimal().getPosition().y));
+
+	}
 }
 
 void AnimalContainer::put(std::vector<Grassblock>& grasse, sf::RenderWindow& r) {

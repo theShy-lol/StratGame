@@ -13,8 +13,8 @@ public:
 	void attack(float dt);
 	void reset_weapon(int animalPositionX, int animalPositionY, sf::Sprite& animal);
 
-	sf::Sprite& getAnimal() { return this->sprite; };
-	sf::Sprite& getWeapon() { for(auto& i : weapons) return i.getFront(); };
+	sf::Sprite& getAnimal() { return this->sprite; }
+	std::vector<Weapon>& getWeapon() {  return weapons; }
 private:
 	std::vector<Weapon> weapons;
 

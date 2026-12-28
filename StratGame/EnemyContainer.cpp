@@ -1,13 +1,13 @@
 #include "EnemyContainer.h"
 #include<SFML/Graphics.hpp>
+#include<iostream>
 #include"Grassblock.h"
 
 EnemyContainer::EnemyContainer() {
 	this->enemies.reserve(capacity);
-	for (int i = 0; i < capacity; ++i) {
-		this->enemies.emplace_back();
-		this->enemies[i].getEnemy().setPosition(1500, 460);
-	}
+	this->enemies.emplace_back();
+	this->enemies.back().getEnemy().setPosition(1500, 460);
+
 }
 void EnemyContainer::draw(sf::RenderWindow& r) {
 	for (auto& i : enemies) {
@@ -17,5 +17,18 @@ void EnemyContainer::draw(sf::RenderWindow& r) {
 void EnemyContainer::move(float dt) {
 	for (auto& i : enemies) {
 		i.getEnemy().move(-moveSpeed * dt, 0.0f);
+	}
+}
+
+void EnemyContainer::takeDamage(Weapon& weapon, int damage) {
+	sf::FloatRect weaponBounds = weapon.getFront().getGlobalBounds();
+	for (auto& i : enemies) {
+		sf::FloatRect enemyBounds = i.getEnemy().getGlobalBounds();
+		if (enemyBounds.intersects(weaponBounds)) {
+			if (weapon.registerHit(i.getID())) {
+				i.takeDamage(damage);
+				i.die();
+			}
+		}
 	}
 }

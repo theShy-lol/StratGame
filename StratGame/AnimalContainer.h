@@ -14,6 +14,7 @@ public:
 	void attack(float dt);
 	void update(float dt, sf::RenderWindow& r);
 
+	std::vector<Animals>& getAnimals() { return animals; }
 private:
 	std::vector<Animals> animals;
 	std::vector<Animals> displayed;
