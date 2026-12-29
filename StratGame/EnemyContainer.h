@@ -3,6 +3,7 @@
 #include"Weapon.h"
 #include"Grassblock.h"
 #include<SFML/Graphics.hpp>
+#include "EnemyWeapons.h"
 
 class EnemyContainer
 {
@@ -12,9 +13,12 @@ public:
 	void draw(sf::RenderWindow& r);
 	void move(float dt);
 	void takeDamage(Weapon& weapon, int damage);
+	void checkCol(AnimalContainer& a);
 private:
 	std::vector<Enemy> enemies;
 	int capacity = 30;
 	int moveSpeed = 100;
+
+	EnemyWeapons enemyWeapon;
 };
 

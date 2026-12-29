@@ -1,7 +1,7 @@
 #include "Enemy.h"
 #include "Constants.h"
-#include<SFML/Graphics.hpp>
-#include<iostream>
+#include <SFML/Graphics.hpp>
+#include <iostream>
 
 Enemy::Enemy() {
 	this->id = this->nextId++;
@@ -26,3 +26,14 @@ void Enemy::takeDamage(int damage) {
 	this->health -= damage;
 }
 
+void Enemy::checkCollision(AnimalContainer& animals) {
+	sf::FloatRect enemieBounds = this->sprite.getGlobalBounds();
+	for (auto& animal : animals.getAnimals()) {
+		sf::FloatRect animalBounds = animal.getAnimal().getGlobalBounds();
+		float x = animalBounds.left + animalBounds.width;
+		float y = this->sprite.getPosition().y;
+		if (enemieBounds.intersects(animalBounds)) {
+			this->sprite.setPosition(x, y);
+		}
+	}
+}

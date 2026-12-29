@@ -7,16 +7,16 @@ class Weapon{
 public:
 	Weapon();
 
-	void draw(sf::RenderWindow& r);
+	virtual void draw(sf::RenderWindow& r);
 	void setPosition(float x, float y);
 	void setOrigin(float x, float y);
-	void resetHits();
+	virtual void resetHits();
 
 	sf::Sprite& getFront() { return this->front; };
 
 	int getDamage() const { return this->damage; };
 
-	bool registerHit(int enemyID) { return hitEnemies.insert(enemyID).second; }
+	virtual bool registerHit(int enemyID) { return hitEnemies.insert(enemyID).second; } 
 private:
 	sf::Sprite front;
 

@@ -7,6 +7,8 @@ EnemyContainer::EnemyContainer() {
 	this->enemies.reserve(capacity);
 	this->enemies.emplace_back();
 	this->enemies.back().getEnemy().setPosition(1500, 460);
+	enemyWeapon.setPosition(this->enemies.back().getEnemy().getPosition().x,
+		this->enemies.back().getEnemy().getPosition().y);
 
 }
 void EnemyContainer::draw(sf::RenderWindow& r) {
@@ -30,5 +32,11 @@ void EnemyContainer::takeDamage(Weapon& weapon, int damage) {
 				i.die();
 			}
 		}
+	}
+}
+
+void EnemyContainer::checkCol(AnimalContainer& a) {
+	for (auto& i : enemies) {
+		i.checkCollision(a);
 	}
 }

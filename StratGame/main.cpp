@@ -6,6 +6,7 @@
 #include"Animals.h"
 #include"AnimalContainer.h"
 #include"EnemyContainer.h"
+#include"EnemyWeapons.h"
 
 
 
@@ -28,6 +29,7 @@ int main() {
 	Animals racoon;
 	EnemyContainer enemy;
 	Weapon weapon;
+	EnemyWeapons enemyWeapon;
 	//Animations
 
 
@@ -46,6 +48,7 @@ int main() {
 			for(auto& w: a.getWeapon())
 				enemy.takeDamage(w, w.getDamage());
 		}
+		enemy.checkCol(animal);
 		enemy.move(dt);
 		animal.update(dt, window);
 		window.clear(sf::Color::Black);
@@ -54,6 +57,7 @@ int main() {
 		plantspace.draw(window);
 		enemy.draw(window);
 		animal.draw(window);
+		enemyWeapon.draw(window);
 		window.display();
 	}
 }
