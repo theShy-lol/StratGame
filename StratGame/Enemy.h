@@ -18,7 +18,7 @@ public:
 
 	int getHealth() const{ return this->health; }
 	int getID() const { return this->id; }
-
+	bool getSeen() const{ return this->inFront; }
 private:
 	sf::Sprite sprite;
 	sf::Texture texture;
@@ -26,6 +26,7 @@ private:
 	int health = 40;
 	int id;
 	inline static int nextId = 0;
-
+	
+	bool inFront = false;
 	
 };

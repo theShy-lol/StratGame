@@ -11,6 +11,8 @@ public:
 	void draw(sf::RenderWindow& r) override;
 
 	bool registerHit(int animalID) override;
+	
+	sf::Sprite& getWeapon() { return this->weapon; }
 private:
 	sf::Sprite weapon;
 

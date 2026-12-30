@@ -33,7 +33,9 @@ void Enemy::checkCollision(AnimalContainer& animals) {
 		float x = animalBounds.left + animalBounds.width;
 		float y = this->sprite.getPosition().y;
 		if (enemieBounds.intersects(animalBounds)) {
+			this->inFront = true;
 			this->sprite.setPosition(x, y);
 		}
+
 	}
 }

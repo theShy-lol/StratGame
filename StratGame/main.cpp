@@ -50,6 +50,7 @@ int main() {
 		}
 		enemy.checkCol(animal);
 		enemy.move(dt);
+		enemy.attack(dt);
 		animal.update(dt, window);
 		window.clear(sf::Color::Black);
 		background.draw(window);
@@ -57,7 +58,6 @@ int main() {
 		plantspace.draw(window);
 		enemy.draw(window);
 		animal.draw(window);
-		enemyWeapon.draw(window);
 		window.display();
 	}
 }

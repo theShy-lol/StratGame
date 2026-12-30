@@ -14,6 +14,7 @@ public:
 	void move(float dt);
 	void takeDamage(Weapon& weapon, int damage);
 	void checkCol(AnimalContainer& a);
+	void attack(float dt);
 private:
 	std::vector<Enemy> enemies;
 	int capacity = 30;

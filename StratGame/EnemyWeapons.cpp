@@ -3,11 +3,11 @@
 #include <iostream>
 
 EnemyWeapons::EnemyWeapons() {
-	if (!this->texture.loadFromFile("Sprites/SabieRobot1.png"))
-		std::cout << "Problem loading the boomerang\n";
+	if (!this->texture.loadFromFile("Sprites/arma.png"))
+		std::cout << "Problem loading the sabie\n";
 	this->texture.setSmooth(true);
 	this->weapon.setTexture(this->texture);
-	this->weapon.scale(0.2, 0.3);
+	this->weapon.scale(0.6, 0.7);
 }
 
 void EnemyWeapons::resetHits(){
