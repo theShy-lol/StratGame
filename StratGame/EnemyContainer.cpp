@@ -18,8 +18,9 @@ void EnemyContainer::draw(sf::RenderWindow& r) {
 void EnemyContainer::move(float dt) {
 	for (auto& i : enemies) {
 		i.getEnemy().move(-moveSpeed * dt, 0.0f);
-		this->enemyWeapon.getWeapon().setPosition(i.getEnemy().getPosition().x - 40,
-			i.getEnemy().getPosition().y - 75);
+		this->enemyWeapon.setOrigin(250, 150);
+		this->enemyWeapon.getWeapon().setPosition(i.getEnemy().getPosition().x,
+			i.getEnemy().getPosition().y + 60);
 	}
 }
  
@@ -45,7 +46,7 @@ void EnemyContainer::checkCol(AnimalContainer& a) {
 void EnemyContainer::attack(float dt) {
 	for (auto& i : enemies) {
 		if (i.getSeen()) {
-			this->enemyWeapon.getWeapon().rotate(45 * dt);
+			this->enemyWeapon.getWeapon().rotate(-45 * dt);
 		}
 	}
 }

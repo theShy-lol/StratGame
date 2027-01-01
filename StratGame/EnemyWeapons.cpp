@@ -8,6 +8,8 @@ EnemyWeapons::EnemyWeapons() {
 	this->texture.setSmooth(true);
 	this->weapon.setTexture(this->texture);
 	this->weapon.scale(0.6, 0.7);
+	sf::FloatRect bounds = this->weapon.getGlobalBounds();
+	this->weapon.setOrigin(bounds.width / 2.f, bounds.height);
 }
 
 void EnemyWeapons::resetHits(){

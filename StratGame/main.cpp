@@ -43,7 +43,7 @@ int main() {
 		}
 		animal.take(window);
 		animal.put(background.getBackground(), window);
-		animal.attack(dt);
+		//animal.attack(dt);
 		for (auto& a : animal.getAnimals()) {
 			for(auto& w: a.getWeapon())
 				enemy.takeDamage(w, w.getDamage());
